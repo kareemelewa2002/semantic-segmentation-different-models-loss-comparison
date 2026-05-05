@@ -3,3 +3,6 @@ conda-env/
 __pycache__/
 *.pyc
 data/
+outputs/models/
+outputs/figures/
+report/report.pdf
