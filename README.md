@@ -34,7 +34,7 @@ pip install -r requirements.txt
 ## Dataset setup
 
 Oxford-IIIT Pet is the only dataset used in this project.
-No manual download is needed; `tensorflow-datasets` pulls it automatically.
+The current implementation uses `torchvision.datasets.OxfordIIITPet` and downloads automatically on first run.
 
 ## Run everything
 
@@ -44,7 +44,7 @@ python run_assignment.py
 
 ## Outputs produced
 
-- `outputs/models/*.keras` (trained weights for A/B/C/D)
+- `outputs/models/*.pt` (trained weights for A/B/C/D)
 - `outputs/figures/loss_curves.png`
 - `outputs/figures/dice_metric_tf_curves.png`
 - `outputs/figures/iou_metric_tf_curves.png`
@@ -53,5 +53,9 @@ python run_assignment.py
 - `outputs/report_assets/metrics_comparison.json`
 - `outputs/report_assets/discussion.md`
 
-## Name: Kareem Ahmed Hashem, ID: 52-0892, Tut.:9
+## Team Information
+
+- Name: Kareem Ahmed Hashem
+- ID: 52-0892
+- Tutorial Group: 9
 
