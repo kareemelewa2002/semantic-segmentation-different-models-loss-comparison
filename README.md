@@ -1,4 +1,4 @@
-# DMET 1001 - Assignment 2 (Semantic Segmentation)
+# Semantic Segmentation: Architecture & Loss Function Comparison
 
 This project runs the assignment from start to finish with one dataset only: Oxford-IIIT Pet.
 
